@@ -1,0 +1,10 @@
+PACOTE DE ENTREGA — PLANNER AI
+
+Conteúdo:
+- README.md: documentação principal para publicação no GitHub.
+- assets/estrutura/: 10 capturas da estrutura do Planner no Notion (página principal, bases e habilidades).
+- assets/testes/: 21 capturas dos cinco testes funcionais realizados no ChatGPT.
+
+Transparência: os testes não foram executados no Notion AI devido ao limite de uso do plano gratuito disponível. Foram realizados no ChatGPT seguindo as instruções das cinco habilidades. As capturas não devem ser descritas como resultados do Notion AI.
+
+Para publicar: extraia o ZIP e envie o conteúdo da pasta planner-ai-entrega-final para a raiz de um repositório público no GitHub. Mantenha a estrutura relativa de pastas para que as imagens do README sejam encontradas.
